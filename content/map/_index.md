@@ -6,6 +6,8 @@ images: ["/img/map-cover.png"]
 
 This map shows our install locations. 
 
+If the map isn't working, it's temporary! Come back later or try our [V2 Map](https://map-v2.nycmesh.net/).
+
 We have been installing many public wifi access points (APs) over the past year on light poles and in hallways. 
 
 Our typical non-hub installs have a LiteBeam and OmniTik AP on the roof and cables to apartments. (We don't include the single-band OmniTiks in the AP count)
